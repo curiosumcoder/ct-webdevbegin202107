@@ -1,3 +1,5 @@
+> ⚠️ Está obsoleto y sin mantenimiento; no se actualizarán sus dependencias.
+
 # Web Developer Beginner
 Material relacionado con el curso de Web Developer Beginner impartido para UCenfotec (modalidad virtual) en Julio 2021.
 
